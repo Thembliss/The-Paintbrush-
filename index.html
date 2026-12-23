@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Paintbrush</title>
+<meta name="description" content="Original handmade paintings, calligraphy, artbooks and crafts by Fairuj Anika Riya.">
+<link rel="icon" href="img/logo.jpg">
+<link rel="preload" href="fonts/anek.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/abril.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<div class="paper" aria-hidden="true"></div>
+
+<header class="nav">
+  <a class="brand glass" href="#home"><img src="img/logo.jpg" alt="" width="40" height="40"><span class="name">The Paintbrush</span></a>
+  <nav class="links glass" id="menu" aria-label="Main">
+    <a href="#home">Home</a>
+    <a href="#artist">Artist</a>
+    <a href="#styles">Styles</a>
+    <div class="drop">
+      <button id="dropBtn" aria-expanded="false" aria-controls="dropList">Gallery <svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></button>
+      <div class="droplist glass" id="dropList"></div>
+    </div>
+    <a href="#community">Community</a>
+    <a class="menuonly" href="#connect">Connect</a>
+  </nav>
+  <a class="btn dark cta" href="#connect">Connect</a>
+  <button class="round glass burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></svg></button>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <svg class="orbit" viewBox="0 0 1200 700" fill="none" aria-hidden="true"><path pathLength="1" d="M-40 640C180 720 560 690 760 470 960 250 860 20 620 40 380 60 250 220 300 380c40 130 230 190 430 130"/></svg>
+  <div class="herotext">
+    <h1><span class="ln"><span>Every</span></span> <span class="ln"><span>brushstroke</span></span> <span class="ln"><span>tells a story</span></span></h1>
+    <p class="sub rise" style="--d:.5s">Original art by <span class="name">Fairuj Anika Riya</span></p>
+    <a class="btn dark rise" style="--d:.62s" href="#styles">Explore collection <i class="arr"><svg viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></i></a>
+  </div>
+  <div class="stage">
+    <div class="lay" data-depth="10"><div class="oval"></div></div>
+    <div class="lay" data-depth="-7"><img class="lotus back" src="img/lotus.webp" alt=""></div>
+    <div class="lay" data-depth="14"><img class="artist" src="img/artist.webp" alt="Fairuj Anika Riya in a crimson hijab, looking to the side with her chin on her hand"></div>
+    <div class="lay" data-depth="-20"><img class="lotus front" src="img/lotus.webp" alt="Pink lotuses cut from one of her paintings"></div>
+  </div>
+  <a class="chip glass rise" style="--d:1s" href="#gallery">
+    <span class="faces"><img src="art/sceneries/0689-s.jpg" alt=""><img src="art/calligraphy/4749-s.jpg" alt=""><img src="art/stamps/8243-s.jpg" alt=""></span>
+    <span><b>100+</b>art collection</span>
+  </a>
+</section>
+
+<section class="about wrap" id="artist">
+  <div class="abouttop">
+    <div class="intro">
+      <p class="label reveal">Meet the artist</p>
+      <h2 class="name reveal">Hi, I’m Fairuj Anika Riya</h2>
+      <p class="lead reveal">I believe every painting tells a story beyond words. Through vibrant colors and delicate brushstrokes, I transform emotions into timeless artwork that people can treasure for years.</p>
+      <a class="btn glass reveal" href="#story">Read my story <i class="arr"><svg viewBox="0 0 24 24"><path d="M12 5v14m-6-6 6 6 6-6"/></svg></i></a>
+    </div>
+    <figure class="pic reveal"><img src="img/portrait.jpg" alt="Portrait of Fairuj Anika Riya among palm leaves" loading="lazy"><figcaption class="glass"><b class="name">Fairuj Anika Riya</b>The artist behind The Paintbrush</figcaption></figure>
+    <figure class="pic reveal" style="--d:.12s"><img src="img/beach.jpg" alt="Fairuj sitting on a beach under a leaning tree, watching the sun go down" loading="lazy"><figcaption class="glass"><b>Inspired by nature</b>Culture and everyday moments</figcaption></figure>
+    <figure class="pic low reveal" style="--d:0.0s"><img src="img/with-birds.jpg" alt="Fairuj sitting on a blue velvet sofa beneath her painting of gold birds" loading="lazy"><figcaption class="glass"><b>Freedom of Birds</b>At home with one of her own paintings</figcaption></figure>
+    <figure class="pic low reveal" style="--d:0.2s"><img src="img/saree.jpg" alt="Fairuj in a magenta and purple saree on wooden steps under a thatched roof" loading="lazy"><figcaption class="glass"><b>Drawn to color</b>In a bright saree under a thatched roof</figcaption></figure>
+  </div>
+  <div class="story" id="story">
+    <div class="journey reveal"><img src="img/garden.jpg" alt="Fairuj in a yellow dress with a white flower in her hijab, sitting on driftwood on a green lawn" loading="lazy"><h2 class="glass">My journey</h2></div>
+    <div class="tale">
+      <p class="reveal">Art has always been my refuge. Growing up in a small town with big dreams, I found solace in colors when words failed me. My journey began with charcoal sketches on leftover newspaper, gradually evolving into the vibrant acrylics and watercolors you see today.</p>
+      <p class="reveal">The path was never easy. There were countless nights of doubt, moments when I questioned whether my art mattered. But every time I picked up my brush, the world melted away, and I knew this was my calling.</p>
+      <p class="reveal">Through The Paintbrush, I aim to share not just artwork, but stories that resonate. Every brushstroke is a conversation between the canvas and my soul. Thank you for being part of this journey.</p>
+    </div>
+  </div>
+  <blockquote id="quote">In every painting, I leave a piece of my soul. In every collector, I find a kindred spirit.</blockquote>
+</section>
+
+<section class="styles wrap" id="styles">
+  <div class="show reveal" id="show" aria-hidden="true">
+  </div>
+  <div class="stylehead">
+    <p class="label reveal">The collection</p>
+    <h2 class="reveal">Explore styles</h2>
+    <p class="lead reveal">From sacred verses to tiny snails, everything here is painted, sculpted or built by hand.</p>
+    <a class="btn glass reveal" href="#gallery">Open the gallery <i class="arr"><svg viewBox="0 0 24 24"><path d="M12 5v14m-6-6 6 6 6-6"/></svg></i></a>
+  </div>
+  <div class="pills" id="pills"></div>
+</section>
+
+<section class="gallery" id="gallery" aria-label="Gallery">
+  <div class="railhold"><nav class="rail glass" id="rail" aria-label="Art styles"></nav></div>
+  <div class="panels" id="panels"></div>
+</section>
+
+<section class="community wrap" id="community">
+  <div class="dark-card reveal">
+    <svg class="ring" viewBox="0 0 900 500" fill="none" aria-hidden="true"><ellipse pathLength="1" cx="690" cy="250" rx="250" ry="150" transform="rotate(-12 690 250)"/></svg>
+    <div class="comtext">
+      <h2><span>Be part</span> of the <em>art community</em></h2>
+      <p>Follow The Paintbrush on Facebook to see the work, share a kind word and talk about a piece of your own.</p>
+      <a class="btn light" href="https://www.facebook.com/thepaintbrushbd" target="_blank" rel="noopener">Join on Facebook <i class="arr"><svg viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></i></a>
+      <small>facebook.com/thepaintbrushbd</small>
+    </div>
+    <div class="wall"><img src="img/cover.jpg" alt="Nine of Fairuj’s artworks arranged in a grid" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="connect wrap" id="connect">
+  <figure class="hand reveal"><img src="img/hand.jpg" alt="An open hand covered in white paint against a textured wall" loading="lazy"></figure>
+  <div>
+    <h2 class="reveal">Let’s connect</h2>
+    <p class="lead reveal">Interested in a painting or a custom commission? Write to Fairuj and tell her what you have in mind.</p>
+    <div class="mail glass reveal"><a href="mailto:fairuj2000@gmail.com">fairuj2000@gmail.com</a><button class="btn dark" id="copy">Copy email</button></div>
+    <div class="social reveal">
+      <a class="glass" href="https://www.facebook.com/thepaintbrushbd" target="_blank" rel="noopener"><b>Facebook</b>thepaintbrushbd</a>
+      <a class="glass" href="https://www.instagram.com/the_paintbrush__" target="_blank" rel="noopener"><b>Instagram</b>@the_paintbrush__</a>
+      <a class="glass" href="https://www.tiktok.com/@the_paintbrush_" target="_blank" rel="noopener"><b>TikTok</b>@the_paintbrush_</a>
+    </div>
+  </div>
+</section>
+<section class="proud" id="achievements" aria-label="Achievements and collaborations">
+  <div class="belt">
+    <ul><li class="ach glass stat"><i class="ico"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.3 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10Z"/></svg></i><span><b>200+</b>Happy customers</span></li><li class="ach glass "><img src="img/b-purnata.jpg" alt="" width="60" height="60"><span><b>Purnata</b>Creative partner since June 2025</span></li><li class="ach glass "><img src="img/b-artlab.jpg" alt="" width="60" height="60"><span><b>Art Lab</b>Brand ambassador, Jan – Mar 2026</span></li><li class="ach glass stat"><i class="ico"><svg viewBox="0 0 24 24"><path d="M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Zm-6 9c0-3.6 2.6-6 6-6s6 2.4 6 6m1-9a3 3 0 1 0-1-5.8M17 14.3c2.4.5 4 2.6 4 5.7"/></svg></i><span><b>30K</b>Members on her page</span></li><li class="ach glass "><img src="img/b-lettre.jpg" alt="" width="60" height="60"><span><b>Lettre.app</b>Stamp artist, “Tiny Wonders” set</span></li><li class="ach glass "><i class="ico name">B</i><span><b>Beboshay</b>Brand ambassador, Apr – Aug 2026</span></li><li class="ach glass "><i class="ico name">M</i><span><b>MiBasky</b>Brand ambassador, Sep – Oct 2026</span></li></ul>
+    <ul aria-hidden="true"><li class="ach glass stat"><i class="ico"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.3 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10Z"/></svg></i><span><b>200+</b>Happy customers</span></li><li class="ach glass "><img src="img/b-purnata.jpg" alt="" width="60" height="60"><span><b>Purnata</b>Creative partner since June 2025</span></li><li class="ach glass "><img src="img/b-artlab.jpg" alt="" width="60" height="60"><span><b>Art Lab</b>Brand ambassador, Jan – Mar 2026</span></li><li class="ach glass stat"><i class="ico"><svg viewBox="0 0 24 24"><path d="M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Zm-6 9c0-3.6 2.6-6 6-6s6 2.4 6 6m1-9a3 3 0 1 0-1-5.8M17 14.3c2.4.5 4 2.6 4 5.7"/></svg></i><span><b>30K</b>Members on her page</span></li><li class="ach glass "><img src="img/b-lettre.jpg" alt="" width="60" height="60"><span><b>Lettre.app</b>Stamp artist, “Tiny Wonders” set</span></li><li class="ach glass "><i class="ico name">B</i><span><b>Beboshay</b>Brand ambassador, Apr – Aug 2026</span></li><li class="ach glass "><i class="ico name">M</i><span><b>MiBasky</b>Brand ambassador, Sep – Oct 2026</span></li></ul>
+    <ul aria-hidden="true"><li class="ach glass stat"><i class="ico"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.3 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10Z"/></svg></i><span><b>200+</b>Happy customers</span></li><li class="ach glass "><img src="img/b-purnata.jpg" alt="" width="60" height="60"><span><b>Purnata</b>Creative partner since June 2025</span></li><li class="ach glass "><img src="img/b-artlab.jpg" alt="" width="60" height="60"><span><b>Art Lab</b>Brand ambassador, Jan – Mar 2026</span></li><li class="ach glass stat"><i class="ico"><svg viewBox="0 0 24 24"><path d="M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Zm-6 9c0-3.6 2.6-6 6-6s6 2.4 6 6m1-9a3 3 0 1 0-1-5.8M17 14.3c2.4.5 4 2.6 4 5.7"/></svg></i><span><b>30K</b>Members on her page</span></li><li class="ach glass "><img src="img/b-lettre.jpg" alt="" width="60" height="60"><span><b>Lettre.app</b>Stamp artist, “Tiny Wonders” set</span></li><li class="ach glass "><i class="ico name">B</i><span><b>Beboshay</b>Brand ambassador, Apr – Aug 2026</span></li><li class="ach glass "><i class="ico name">M</i><span><b>MiBasky</b>Brand ambassador, Sep – Oct 2026</span></li></ul>
+  </div>
+</section>
+</main>
+
+<footer class="wrap"><p class="name wordmark">The Paintbrush</p><span>© 2026 The Paintbrush. Crafted with creativity.</span><a href="#home">Back to top</a></footer>
+
+<dialog id="folder" class="folder" aria-labelledby="folderTitle"><div class="fhead"><h2 id="folderTitle"></h2><button class="round glass" data-close aria-label="Close"><svg viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div><div class="masonry" id="masonry" data-lenis-prevent></div></dialog>
+<dialog id="viewer" class="viewer" aria-label="Artwork, full size">
+  <img id="vimg" alt="">
+  <button class="round glass vclose" data-close aria-label="Close"><svg viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+  <div class="vbar glass"><button class="round" id="vprev" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button><span><b id="vtitle"></b><i id="vcount"></i></span><button class="round" id="vnext" aria-label="Next"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button></div>
+</dialog>
+
+<script src="lenis.min.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
