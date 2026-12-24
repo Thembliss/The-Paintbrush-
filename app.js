@@ -1,7 +1,7 @@
 {
 const $=s=>document.querySelector(s), $$=(s,e=document)=>[...e.querySelectorAll(s)];
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches, clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
-const src=(s,a,small)=>`art/${s.id}/${a[0]}${small?'-s':''}.jpg`;
+const src=(s,a,small)=>`art/${a[3]||s.id}/${a[0]}${small?'-s':''}.jpg`;
 const I={prev:'<svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg>',next:'<svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg>',
 grid:'<svg viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="2"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="2"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="2"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="2"/></svg>',
 full:'<svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7"/></svg>',go:'<i class="arr"><svg viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></i>'};
@@ -53,7 +53,7 @@ const decks=panels.map((p,k)=>{
   function paint(){queued=false;const w=step(),pos=track.scrollLeft/w,mid=clamp(Math.round(pos),0,lis.length-1);
     lis.forEach((l,i)=>{const raw=i-pos,L=lis.length,d=raw>L/2?raw-L:raw<-L/2?raw+L:raw,a=Math.abs(d),shift=(d-raw)*w;l.style.zIndex=100-Math.round(a*10);
       if(a>3.6){cards[i].style.visibility='hidden';return}
-      const sg=Math.sign(d),x=a<1?-.38*a:-.38-(a-1)*.72,sc=a<1?1-.1*a:Math.max(.62,.9-(a-1)*.12);
+      const sg=Math.sign(d),x=a<1?-.29*a:-.29-(a-1)*.65,sc=a<1?1-.1*a:Math.max(.62,.9-(a-1)*.12);
       cards[i].style.visibility='';cards[i].style.opacity=clamp(3.6-a,0,1);
       cards[i].style.transform=`translateX(${shift+sg*x*w}px) rotateY(${-sg*Math.min(a,1)*13}deg) scale(${sc})`;
       cards[i].firstElementChild.style.filter=a>.05?`brightness(${1-Math.min(a,2)*.09})`:''});
@@ -86,7 +86,7 @@ let sx=0,sy=0;viewer.addEventListener('touchstart',e=>{sx=e.touches[0].clientX;s
 const pills=$$('.pill'),cuts=$$('#show img');let hold=false,turn=0;
 const pick=i=>{turn=i;cuts.forEach((c,n)=>c.classList.toggle('on',n===i));pills.forEach((c,n)=>c.classList.toggle('on',n===i))};
 pills.forEach((p,i)=>{p.onpointerenter=p.onfocus=()=>{hold=true;pick(i)};p.onpointerleave=p.onblur=()=>hold=false});pick(0);
-if(!calm)setInterval(()=>{if(!hold&&!document.hidden)pick((turn+1)%5)},3200);
+if(!calm)setInterval(()=>{if(!hold&&!document.hidden)pick((turn+1)%STYLES.length)},3200);
 
 /* ---------- reveals and scroll-linked movement ---------- */
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('seen');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -6% 0px'});

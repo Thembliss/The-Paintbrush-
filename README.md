@@ -18,6 +18,7 @@ To preview it on your computer, open `index.html` in a browser.
 | `data.js` | Gallery pieces: file number, title, description |
 | `style.css` | Colors, fonts, layout |
 | `app.js` | Scrolling, galleries, menus |
+| `doves.js` | The two doves that fly in the background while scrolling |
 | `art/` | Artwork, one folder per style |
 | `img/` | Photos, cutouts, backgrounds, brand logos |
 
